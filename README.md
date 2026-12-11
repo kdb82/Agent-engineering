@@ -1,6 +1,6 @@
 # Agent Engineering
 
-Coursework for an agent engineering class at BYU. Over the semester I built a small command-line AI agent on the OpenAI Responses API, step by step: first a single prompt, then a chatbot with memory, then an agent that calls tools on my computer. Each assignment has a written report on what I tried and what I found.
+Coursework for an agent engineering class at BYU. Over the semester I built a small command-line AI agent on the OpenAI Responses API, step by step: first a single prompt, then a chatbot with memory, then an agent that calls tools on my computer. Each assignment has a written report on what I tried and what I found as I explored the limitations and capabilities of LLMs.
 
 ## What the agent does
 
